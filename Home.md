@@ -21,6 +21,7 @@ The same can be done with Arduino:
 [Many tutorials on Youtube from Ruberducky with Arduino](https://www.youtube.com/results?search_query=rubber+ducky+arduino+)
 
 HOW DOES THIS WORK:
+
 Web with Payloads Generated service, Encoder-Decoder and short list of user scripts:
 
 
