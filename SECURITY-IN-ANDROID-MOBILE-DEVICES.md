@@ -133,7 +133,16 @@ Android with ith TWRP Recovery Installed.
 Download your prefered and compatible build, i use minimal and Flash it.
 
 
+### A - Install & Setup
 
+
+```console
+- Flash with Odin DU rom
+- Flash from revovery gapps
+- Flash from revovery NetHunter
+- Install Android Apps (Must be activated Unknow Sources)
+- Initial boot and setup
+```
 
 
 
