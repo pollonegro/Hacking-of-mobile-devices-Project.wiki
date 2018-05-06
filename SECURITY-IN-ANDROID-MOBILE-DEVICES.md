@@ -54,8 +54,8 @@ This list is regularly updated from http://www.linux-usb.org/usb.ids, which main
 
 ### Different firmware:
 ![firmwares](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/firm.png)
+![firmwares](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/firm2.png)
 
-![https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/firm2.png](firmwares)
 
 ### Payloads:
 
