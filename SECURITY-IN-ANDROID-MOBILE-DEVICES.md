@@ -144,9 +144,18 @@ Download your prefered and compatible build, i use minimal and Flash it.
 - Initial boot and setup
 ```
 
+### B - Kali Linux NetHunter
+
+NetHunter supports Wireless 802.11 frame injection, one-click MANA Evil Access Point setups, HID keyboard (Teensy like attacks), as well as BadUSB MITM attacks
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/nethunter.png)
 
 
+### C - Other Tools
 
-
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/apps1.png)
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/apps2.png)
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/apps3.png)
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/apps4.png)
 
 
