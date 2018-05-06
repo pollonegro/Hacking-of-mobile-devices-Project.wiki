@@ -105,6 +105,20 @@ Characteristics of MitmAP Python Script -
 While looking for the name of the wifi interface to use it as ap "wlan0" and eth0 is the interface from which we are getting Internet.
 ```
 
+![https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/iw.png](iwconfig)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ssl.png)
+
+```console
+The process will start automatically and will instantly create a fake AP called "mitmAP" that we will complete in the previous screen capture and we will automatically obtain access to the Internet from the eth0 interface with the help of the bridge tools.
+```
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/1.png)
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/2.png)
+
+
+
+
 
 
 
