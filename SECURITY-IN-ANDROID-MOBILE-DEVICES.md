@@ -127,7 +127,10 @@ URLSNARF (for URL tracking), MAILSNARF (for mail tracking) and DSNIFF (for detec
 
 # 4 - Kali Android pentesting device
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/kali.png)
 
+Android with ith TWRP Recovery Installed.
+Download your prefered and compatible build, i use minimal and Flash it.
 
 
 
