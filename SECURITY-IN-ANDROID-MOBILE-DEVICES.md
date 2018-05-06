@@ -94,10 +94,16 @@ Characteristics of MitmAP Python Script -
 • Save results in the file
 ```
 
+### Install:
 
+`git clone https://github.com/xdavidhu/mitmAP`
 
+![install mitmap](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/mi.png)
 
-
+```console
+(Y) - Install (it does it the first time) / Update dependencies.
+While looking for the name of the wifi interface to use it as ap "wlan0" and eth0 is the interface from which we are getting Internet.
+```
 
 
 
