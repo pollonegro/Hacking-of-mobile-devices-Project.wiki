@@ -137,10 +137,10 @@ Download your prefered and compatible build, i use minimal and Flash it.
 
 
 ```console
-- Flash with Odin DU rom
-- Flash from revovery gapps
-- Flash from revovery NetHunter
-- Install Android Apps (Must be activated Unknow Sources)
+- Flash rom with Odin DU 
+- Flash gapps from revovery
+- Flash NetHunter from revovery
+- Install Android Apps (Unknow Sources must be activated)
 - Initial boot and setup
 ```
 
