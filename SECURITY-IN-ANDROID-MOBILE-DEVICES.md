@@ -26,16 +26,43 @@ HOW DOES THIS WORK:
 
 Web with Payloads Generated service, Encoder-Decoder and short list of user scripts:
 
+![Duck Toolkit](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/rub1.png)
 
-[Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
-[Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
-[Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
-[Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
+Payload Generation:
+![Payload Generation](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/rub2.png)
+![Payload Generation](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/rub3.png)
+
+Encoder:
+![Encoder](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/encoder.png)
+
+Decoder:
+![Decoder](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/decoder.png)
 
 
+### VID generator and PID:
+In the latest versions of the firmware, it is possible to change the VID and the PID which tells the operating system what the manufacturer is and the type of device.
+This page allows you to generate a file that is placed on the SD card along with inject.bin and will change the way the operating system registers the device
+For example, selecting Apple.Inc and Keyboard [ALPS] will cause the duckling to appear in the operating system as a legitimate Apple keyboard.
+This list is regularly updated from http://www.linux-usb.org/usb.ids, which maintains a list of USB IDS.
 
 
+![Vid Pid Generator](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/vidgen.png)
 
+![Scripts](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/scripts.png)
 
+## RECURSOS:
+
+### Different firmware:
+![firmwares](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/firm.png)
+
+![https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/firm2.png](firmwares)
+
+### Payloads:
+
+[Payloads of ha5darren on GitHub](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads)
+
+[Hak5 forum with payloads ..](https://forums.hak5.org/forum/56-usb-rubber-ducky/)
+
+So far we have a "USB pendrive" that when connected, injects the preprogrammed code.
 
 
