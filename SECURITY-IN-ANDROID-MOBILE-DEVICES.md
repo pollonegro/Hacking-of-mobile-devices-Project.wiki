@@ -22,7 +22,7 @@ The same can be done with Arduino:
 [Repositories "Arduino Rubberducky" on Github](https://github.com/search?utf8=%E2%9C%93&q=rubberducky+arduino&type=)
 [Many tutorials on Youtube from Ruberducky with Arduino](https://www.youtube.com/results?search_query=rubber+ducky+arduino+)
 
-HOW DOES THIS WORK:
+### HOW DOES THIS WORK:
 
 Web with Payloads Generated service, Encoder-Decoder and short list of user scripts:
 
@@ -74,9 +74,10 @@ With a 4-digit PIN and the default value of 5 attempts followed by a 30-second w
 
 # Mitm attack
 
+Ataque mitm original (tablas arp)	
+![Original mitm attack (arp tables)](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ap.jpg)
+![Attack mitmAP (with ap)](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ap.jpg)
+![mitmap](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/mithap.png)
 
-
-
-
-
+[MitmAP](https://github.com/xdavidhu/mitmAP) easily automates the process of creating an evil access point and can snoop data from any protocol such as HTTP, HTTPS or FTP, etc.
 
