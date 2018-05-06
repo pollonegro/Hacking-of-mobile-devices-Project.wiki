@@ -27,7 +27,10 @@ HOW DOES THIS WORK:
 Web with Payloads Generated service, Encoder-Decoder and short list of user scripts:
 
 
-
+[Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
+[Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
+[Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
+[Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
 
 
 
