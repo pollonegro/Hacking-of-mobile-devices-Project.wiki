@@ -148,8 +148,8 @@ Download your prefered and compatible build, i use minimal and Flash it.
 
 NetHunter supports Wireless 802.11 frame injection, one-click MANA Evil Access Point setups, HID keyboard (Teensy like attacks), as well as BadUSB MITM attacks
 
-![](https://drive.google.com/open?id=1pGdRlrYabuvZxBOZ0dO0d1uV5w0iJuIX)
 
+[Kali NetHunter Demo Video](https://drive.google.com/open?id=1pGdRlrYabuvZxBOZ0dO0d1uV5w0iJuIX)
 
 ### C - Other Tools
 
