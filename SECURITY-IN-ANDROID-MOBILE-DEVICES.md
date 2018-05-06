@@ -114,8 +114,26 @@ The process will start automatically and will instantly create a fake AP called 
 ```
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/1.png)
+```console
+Two more windows will open automatically, DRIFTNET (to snort images) and WIRESHARK (to snort passwords).
+Password of an FTP session in plain text format:
+```
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/2.png)
 
+```console
+URLSNARF (for URL tracking), MAILSNARF (for mail tracking) and DSNIFF (for detecting more than 25 protocols) can be used.
+```
+
+
+
+
+
+
+
+https://www.yeahhub.com/automated-mitm-attack-with-mitmap-python-script/
+http://www.movilexperto.com/mitmap-un-programa-todo-en-uno-para-realizar-ataques-man-in-the-middle/
+https://latesthackingnews.com/2017/01/08/mitmap-simple-tool-create-fake-ap-sniff-data/
+https://www.yeahhub.com/automated-mitm-attack-with-mitmap-python-script/
 
 
 
