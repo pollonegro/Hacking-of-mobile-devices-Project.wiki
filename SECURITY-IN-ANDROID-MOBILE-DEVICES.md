@@ -81,3 +81,25 @@ Ataque mitm original (tablas arp)
 
 [MitmAP](https://github.com/xdavidhu/mitmAP) easily automates the process of creating an evil access point and can snoop data from any protocol such as HTTP, HTTPS or FTP, etc.
 
+
+```console
+Characteristics of MitmAP Python Script -
+• SSLstrip2 (for HTTPS detection)
+• Driftnet (to snort images)
+• Tshark
+• Access point with all functions, with configurable speed limit
+• mitmproxy
+• Wireshark (for packet capture)
+• DNS Spoofing
+• Save results in the file
+```
+
+
+
+
+
+
+
+
+
+
