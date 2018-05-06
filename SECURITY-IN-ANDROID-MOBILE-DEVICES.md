@@ -130,10 +130,6 @@ URLSNARF (for URL tracking), MAILSNARF (for mail tracking) and DSNIFF (for detec
 
 
 
-https://www.yeahhub.com/automated-mitm-attack-with-mitmap-python-script/
-http://www.movilexperto.com/mitmap-un-programa-todo-en-uno-para-realizar-ataques-man-in-the-middle/
-https://latesthackingnews.com/2017/01/08/mitmap-simple-tool-create-fake-ap-sniff-data/
-https://www.yeahhub.com/automated-mitm-attack-with-mitmap-python-script/
 
 
 
