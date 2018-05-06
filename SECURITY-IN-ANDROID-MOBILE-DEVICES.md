@@ -1,4 +1,7 @@
 
+### Why have I chosen android?
+
+![Grafica dispositivos moviles](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/grafica.png)
 
 
 [Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
