@@ -66,3 +66,11 @@ This list is regularly updated from http://www.linux-usb.org/usb.ids, which main
 So far we have a "USB pendrive" that when connected, injects the preprogrammed code.
 
 
+[Brute force to mobile pin code](https://forums.hak5.org/topic/28165-payload-android-brute-force-4-digit-pin/)
+
+![Pin](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/pin.png)
+
+With a 4-digit PIN and the default value of 5 attempts followed by a 30-second wait time, you get it in approximately 16.6 hours. (never get tired, bored or have to urinate). For 5 digits, it would take 166 hours. 10 digits in 1902.2 years.
+
+
+
