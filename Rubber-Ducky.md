@@ -69,29 +69,8 @@ Payloads:
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/j.png)
 
-Con un PIN de 4 dígitos y el valor predeterminado de 5 intentos seguidos por un tiempo de espera de 30 segundos, lo consigue en aproximadamente 16.6 horas. (nunca se cansa, aburre o tiene que orinar). Para 5 dígitos, tardaría 166 horas. 10 dígitos en 1902.2 años. 
-
-
-
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/k.png)
 
+Con un PIN de 4 dígitos y el valor predeterminado de 5 intentos seguidos por un tiempo de espera de 30 segundos, lo consigue en aproximadamente 16.6 horas. (nunca se cansa, aburre o tiene que orinar). Para 5 dígitos, tardaría 166 horas. 10 dígitos en 1902.2 años. 
+
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/l.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/m.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/n.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/o.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/p.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/q.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/r.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/s.png)
-
-
-
-
-
