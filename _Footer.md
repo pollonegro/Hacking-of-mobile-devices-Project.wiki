@@ -1,1 +1,1 @@
-Pollonegro 2018 Only educational purposes
+Pollonegro 2018 - Educational purpose only.
