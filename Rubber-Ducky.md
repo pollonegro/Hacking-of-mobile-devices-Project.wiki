@@ -56,13 +56,15 @@ Firmwares diferentes:
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/i.png)
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/j.png)
+
+
 Payloads:
 
 [Payloads de ha5darren en GitHub.](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads)
 
 [Foro de hak5 con payloads..](https://forums.hak5.org/forum/56-usb-rubber-ducky/)
 
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/j.png)
 
 
 
