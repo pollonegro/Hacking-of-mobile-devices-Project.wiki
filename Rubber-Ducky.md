@@ -1,0 +1,44 @@
+## [Rubber Ducky](https://hakshop.com/products/usb-rubber-ducky-deluxe)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/rub.png)
+
+El USB Rubber Ducky es una herramienta de inyección de teclas disfrazada como una unidad flash genérica (pendrive USB). Las computadoras lo reconocen como un teclado normal y aceptan payloads preprogramados a más de 1000 palabras por minuto.
+Los payloads se crean con un lenguaje de scripting simple y se pueden usar para ejecutar shells inversas, inyectar binarios, iterar códigos pin por fuerza bruta y muchas otras funciones.
+Esto vale 45$ + envío total creo recordar 60$.
+Lo mismo se puede hacer con Arduino:
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/1.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/2.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/3.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/4.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/5.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/6.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/7.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/8.png)
+
+
+[Rubber ducky con Arduino por 3$](https://seytonic.com/2016/11/04/3-usb-rubber-ducky/)
+
+[Comprarlo en Aliexpress ](https://es.aliexpress.com/store/product/Pro-Micro-ATmega32U4-5V-16MHz-Replace-ATmega328-For-Arduino-Pro-Mini-With-2-Row-Pin-Header/221555_32808519179.html?spm=a219c.search0104.3.2.122642955b2LhO&ws_ab_test=searchweb0_0,searchweb201602_2_10152_10151_10065_10344_10068_10342_10547_10343_10340_10548_10341_10696_10084_10083_10618_10307_10301_10303_5711215_10313_10059_10184_10534_10682_10681_10683_100031_10103_10624_10680_10623_443_10622_10621_10620,searchweb201603_6,ppcSwitch_5&algo_expid=4f14a2d3-999d-4fc6-abfa-3813c6ec1978-0&algo_pvid=4f14a2d3-999d-4fc6-abfa-3813c6ec1978&transAbTest=ae803_4&priceBeautifyAB=0)
+
+[En Aliexpres ATmega32u3 “badusb”](https://es.aliexpress.com/wholesale?catId=0&initiative_id=SB_20180318235611&SearchText=badusb)
+
+
+
+
+
+
+
+
+
+
+
+
+
