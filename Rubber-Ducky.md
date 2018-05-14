@@ -7,11 +7,7 @@ Los payloads se crean con un lenguaje de scripting simple y se pueden usar para 
 Esto vale 45$ + envío total creo recordar 60$.
 Lo mismo se puede hacer con Arduino:
 
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/1.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/2.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/3.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/4.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/5.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/6.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/7.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/8.png)
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/1.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/2.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/3.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/4.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/5.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/6.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/7.png)![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/8.png)
 
 
 [Rubber ducky con Arduino por 3$](https://seytonic.com/2016/11/04/3-usb-rubber-ducky/)
