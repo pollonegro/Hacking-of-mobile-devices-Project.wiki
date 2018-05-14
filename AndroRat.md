@@ -9,6 +9,7 @@ Multiplataforma disponible para Linux, Windows y Apple OS
 Tiene 2 partes:
 
 Servidor: aplicación de escritorio basada en framework electron (panel de control)
+
 Cliente: aplicación de Android (backdoor)
 
 ### Instalacion manual:
