@@ -4,7 +4,7 @@ Index:
 
 [2 - Rubber Ducky - Badusb - arduino](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/wiki/Rubber-Ducky)
 
-[3 - MITM - Rogue AP](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/wiki/Analyzing-communications)
+[3 - MITM - Rogue AP](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/wiki/mitm)
 
 [4 - Captive portal](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/wiki/Captive-portal)
 
