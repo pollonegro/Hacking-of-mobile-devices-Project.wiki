@@ -30,3 +30,15 @@ Why have I chosen android? (like attacker)
       4 - Android Remote Administration Tool
       
       5 - Kali Android pentesting device
+
+
+Fuentes:
+
+
+[https://www.yeahhub.com/automated-mitm-attack-with-mitmap-python-script/](https://www.yeahhub.com/automated-mitm-attack-with-mitmap-python-script/)
+
+[http://www.movilexperto.com/mitmap-un-programa-todo-en-uno-para-realizar-ataques-man-in-the-middle/](http://www.movilexperto.com/mitmap-un-programa-todo-en-uno-para-realizar-ataques-man-in-the-middle/)
+
+[https://latesthackingnews.com/2017/01/08/mitmap-simple-tool-create-fake-ap-sniff-data/](https://latesthackingnews.com/2017/01/08/mitmap-simple-tool-create-fake-ap-sniff-data/)
+
+[https://www.yeahhub.com/automated-mitm-attack-with-mitmap-python-script/](https://www.yeahhub.com/automated-mitm-attack-with-mitmap-python-script/)
