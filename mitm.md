@@ -35,4 +35,9 @@ Al configurar todas las configuraciones, el proceso se iniciará automáticament
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/r.png)
 
+Se abrirán automáticamente dos ventanas más, DRIFTNET (para esnifar imágenes) y WIRESHARK (para esnifar contraseñas).
+Contraseña de una sesión de FTP en formato de texto plano:
+
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/s.png)
+
+Se puede usar URLSNARF (para el rastreo de URL), MAILSNARF (para el rastreo de correo) y DSNIFF (para detectar más de 25 protocolos).
