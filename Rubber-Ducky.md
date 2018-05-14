@@ -17,12 +17,47 @@ Lo mismo se puede hacer con Arduino:
 [En Aliexpres ATmega32u3 “badusb”](https://es.aliexpress.com/wholesale?catId=0&initiative_id=SB_20180318235611&SearchText=badusb)
 
 
+# Programar el dispositivo:
 
+Puede hacerse mediante una archivo java descargado del repositorio del autor o mediante su servicio web con generado de Payloads, Encoder-Decoder y algunos ejemplos de scripts de usuarios
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/a.png)
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/b.png)
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/c.png)
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/d.png)
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/e.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/f.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/g.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/h.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/i.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/j.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/k.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/l.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/m.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/n.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/o.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/p.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/q.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/r.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/s.png)
 
 
 
