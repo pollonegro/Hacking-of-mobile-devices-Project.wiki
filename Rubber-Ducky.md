@@ -27,9 +27,20 @@ Puede hacerse mediante una archivo java descargado del repositorio del autor o m
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/c.png)
 
+Encoder
+
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/d.png)
 
+Decoder
+
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/e.png)
+
+Generador VID y PID:
+En las últimas versiones del firmware, es posible cambiar el VID y el PID lo que le dice al sistema operativo cuál es el fabricante y el tipo de dispositivo.
+Esta página le permite generar un archivo que se coloca en la tarjeta SD junto con inject.bin y cambiará la forma en que el sistema operativo registra el dispositivo
+Por ejemplo, al seleccionar Apple.Inc y Keyboard [ALPS] hará que el patito aparezca en el sistema operativo como un teclado legítimo de Apple.
+Esta lista se actualiza regularmente desde http://www.linux-usb.org/usb.ids, que mantiene una lista de USB IDS.
+
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/f.png)
 
