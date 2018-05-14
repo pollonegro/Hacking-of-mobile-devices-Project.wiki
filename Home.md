@@ -1,1 +1,32 @@
-Welcome to the Hacking-of-mobile-devices-Project wiki!
+Smartphone attacks are a serious concern for businesses and individuals today. The early part of smartphone proliferation was relatively quiet in terms of cyberattacks. Back then, traditional desktop/laptop and server environments were far more attractive targets due to the sheer numbers of them deployed worldwide. 
+
+Now this is reversing...
+
+
+   
+Why have I chosen android? (like victims):
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/raw/master/img/grafica.png)
+
+
+Why have I chosen android? (like attacker)
+
+     Pros:
+        - Portable
+        - Fast loading
+        - Considerable autonomy
+        - Can be hiding collecting information
+        - Can be remotely controlled by 4G networks.
+      
+     Cons:
+        - Limited tools
+        - For advanced functions, postproduction is necessary
+
+
+      
+      1 - Rubber Ducky / Badusb / arduino 
+      2 - Man In The Middle (MITM) SSL Proxy (Rogue AP)
+      3 - Phishing with captive portals (Evil Twin)
+      4 - Android Remote Administration Tool
+      
+      5 - Kali Android pentesting device
