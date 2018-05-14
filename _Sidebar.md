@@ -2,7 +2,7 @@ Index:
 
 [1 - Home](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/wiki)
 
-[2 - Rubber Ducky - Badusb - arduino](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/wiki/Tor-Proxy)
+[2 - Rubber Ducky - Badusb - arduino](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/wiki/Rubber-Ducky)
 
 [3 - MITM - Rogue AP](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/wiki/Analyzing-communications)
 
