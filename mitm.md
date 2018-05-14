@@ -5,6 +5,8 @@
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/m.png)
 
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/n.png)
+
 MitmAP automatiza fácilmente el proceso de creación de un punto de acceso maligno y puede esnifar datos de cualquier protocolo como HTTP, HTTPS o FTP, etc.
 Características de MitmAP Python Script - 
 •	SSLstrip2 (para detección de HTTPS)
@@ -20,15 +22,15 @@ Características de MitmAP Python Script -
 Instalar MitmAP
 git clone https://github.com/xdavidhu/mitmAP
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/o.png)
 
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/n.png)
 
 (Y) - Instalar (lo hace la primera vez) / Actualizar dependencias.
 Mientras se busca el nombre de la interfaz wifi para usarla como ap " wlan0 " y eth0 es la interfaz desde la que estamos obteniendo Internet.
 
 
 
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/o.png)
+
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/p.png)
 
