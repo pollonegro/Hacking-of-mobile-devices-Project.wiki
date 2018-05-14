@@ -4,7 +4,6 @@
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/m.png)
 
-
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/n.png)
 
 MitmAP automatiza fácilmente el proceso de creación de un punto de acceso maligno y puede esnifar datos de cualquier protocolo como HTTP, HTTPS o FTP, etc.
@@ -19,22 +18,20 @@ Características de MitmAP Python Script -
 •	Guardar resultados en el archivo
 
 
-Instalar MitmAP
+### Instalar MitmAP
+
 git clone https://github.com/xdavidhu/mitmAP
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/o.png)
 
-
 (Y) - Instalar (lo hace la primera vez) / Actualizar dependencias.
 Mientras se busca el nombre de la interfaz wifi para usarla como ap " wlan0 " y eth0 es la interfaz desde la que estamos obteniendo Internet.
-
-
-
-
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/p.png)
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/q.png)
+
+Al configurar todas las configuraciones, el proceso se iniciará automáticamente y creará instantáneamente un AP falso denominado "mitmAP" que completaremos en la captura de pantalla anterior y obtendremos automáticamente el acceso a Internet desde la interfaz eth0 con la ayuda de las herramientas de bridge.
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/r.png)
 
