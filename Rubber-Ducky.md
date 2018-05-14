@@ -50,11 +50,28 @@ Scripts de usuarios:
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/g.png)
 
+Firmwares diferentes:
+
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/h.png)
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/i.png)
 
+Payloads:
+
+[Payloads de ha5darren en GitHub.](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads)
+
+[Foro de hak5 con payloads..](https://forums.hak5.org/forum/56-usb-rubber-ducky/)
+
+
+
+
+### [Fuerza bruta al código pin de móvil: ](https://forums.hak5.org/topic/28165-payload-android-brute-force-4-digit-pin/)
+
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/j.png)
+
+Con un PIN de 4 dígitos y el valor predeterminado de 5 intentos seguidos por un tiempo de espera de 30 segundos, lo consigue en aproximadamente 16.6 horas. (nunca se cansa, aburre o tiene que orinar). Para 5 dígitos, tardaría 166 horas. 10 dígitos en 1902.2 años. 
+
+
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/imgrub/k.png)
 
