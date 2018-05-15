@@ -2,21 +2,52 @@ Weeman y Ngrok son herramientas para realizar ataques de phishing
 
 Weeman nos facilita tener un servidor HTTP para phishing en Python. Y ngrok garantiza la creación de túneles seguros a un servidor local.
 
-### Instalacion de Ngrok (Multiplataforma)
+### Instalacion de Ngrok (Multiplataforma Windows y Linux)
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/3.png)
 
 En Windows:
-
-Descargar y descomprimir el archivo zip, y ejecutar por consola:
+Descomprimir y ejecutar por consola:
 
 ``````console
 ngrok authtoken 3boZuzYYwg1GJwNSp5EEE_6bwZHof7d6Mhwam96dyx7
+``````
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/4.png)
+
+
+
+En Linux:
+``````console
+unzip /path/to/ngrok.zip
+./ngrok authtoken 3boZuzYYwg1GJwNSp5EEE_6bwZHof7d6Mhwam96dyx7
+``````
+
+
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/1.png)
+
+
+
+Instalacion Weeman:
+
+``````console
+git clone https://github.com/samyoyo/weeman.git
+cd weeman 
+chmod +x weeman.py 
+python weeman.py
+show
+``````
+
+
+Iniciar servicio https puerto 8080:
+
+``````console
 
 //ngrok http 80                    //Iniciar el servicio http
-ngrok http -bind-tls=true 8080     //Iniciar el servicio https 
+ngrok http -bind-tls=true 8080     
 
 ``````
+
 
 Configuracion de Weeman:
 
@@ -26,6 +57,7 @@ set action_url xxx_ngrok.io
 set port 8080
 run
 ````````
+
 
 
 
