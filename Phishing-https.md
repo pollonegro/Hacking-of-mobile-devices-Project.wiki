@@ -10,7 +10,10 @@ En Windows:
 
 Descargar y descomprimir el archivo zip, y ejecutar por consola:
 
-`ngrok authtoken 3boZuzYYwg1GJwNSp5EEE_6bwZHof7d6Mhwam96dyx7`
+``````console
+ngrok authtoken 3boZuzYYwg1GJwNSp5EEE_6bwZHof7d6Mhwam96dyx7
+``````
+
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/1.png)
 
