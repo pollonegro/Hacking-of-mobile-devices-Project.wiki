@@ -7,6 +7,7 @@ Weeman nos facilita tener un servidor HTTP para phishing en Python. Y ngrok gara
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/3.png)
 
 En Windows:
+
 Descomprimir y ejecutar por consola:
 
 ``````console
