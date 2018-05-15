@@ -4,5 +4,9 @@ Weeman nos facilita tener un servidor HTTP para phishing en Python. Y ngrok gara
 
 Instalacion de Ngrok
 
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/3.png)
+
+
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/1.png)
 
