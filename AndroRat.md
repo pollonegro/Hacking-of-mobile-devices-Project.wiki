@@ -98,9 +98,6 @@ La apk se transfiere al terminal android, y al instalarse:
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/spy/9.png)
 
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/spy/10.png)
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/spy/11.png)
 
 
 
@@ -186,6 +183,7 @@ set_desktop - changes the meterpreter desktop
 uictl - enables control of some of the user interface components
 ``````
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/spy/11.png)
 
 
 
