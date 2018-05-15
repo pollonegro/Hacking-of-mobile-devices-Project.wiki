@@ -42,6 +42,8 @@ show
 
 Iniciar servicio https puerto 8080:
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/5.png)
+
 ``````console
 
 //ngrok http 80                    //Iniciar el servicio http
@@ -49,14 +51,14 @@ ngrok http -bind-tls=true 8080
 
 ``````
 
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/5.png)
-
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/6.png)
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/7.png)
 
 
 Configuracion de Weeman:
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/8.png)
 
 ``````console
 set url https://facebook.com
