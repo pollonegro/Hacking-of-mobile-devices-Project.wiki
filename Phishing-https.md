@@ -18,6 +18,19 @@ ngrok http -bind-tls=true 8080     //Iniciar el servicio https
 
 ``````
 
+Configuracion de Weeman:
+
+``````console
+set url https://facebook.com
+set action_url xxx_ngrok.io
+set port 8080
+run
+````````
+
+
+
+
+
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/1.png)
 
