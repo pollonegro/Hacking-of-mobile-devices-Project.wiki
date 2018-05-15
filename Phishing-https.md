@@ -12,6 +12,10 @@ Descargar y descomprimir el archivo zip, y ejecutar por consola:
 
 ``````console
 ngrok authtoken 3boZuzYYwg1GJwNSp5EEE_6bwZHof7d6Mhwam96dyx7
+
+//ngrok http 80                    //Iniciar el servicio http
+ngrok http -bind-tls=true 8080     //Iniciar el servicio https 
+
 ``````
 
 
