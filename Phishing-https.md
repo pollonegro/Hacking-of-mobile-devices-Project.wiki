@@ -49,6 +49,12 @@ ngrok http -bind-tls=true 8080
 
 ``````
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/5.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/6.png)
+
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/7.png)
+
 
 Configuracion de Weeman:
 
