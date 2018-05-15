@@ -31,6 +31,8 @@ unzip /path/to/ngrok.zip
 
 Instalacion Weeman:
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/8.png)
+
 ``````console
 git clone https://github.com/samyoyo/weeman.git
 cd weeman 
@@ -58,7 +60,7 @@ ngrok http -bind-tls=true 8080
 
 Configuracion de Weeman:
 
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/8.png)
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/9.png)
 
 ``````console
 set url https://facebook.com
@@ -73,5 +75,5 @@ run
 
 
 
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/1.png)
+
 
