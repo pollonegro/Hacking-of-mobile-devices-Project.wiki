@@ -29,7 +29,7 @@ unzip /path/to/ngrok.zip
 
 
 
-Instalacion Weeman:
+### Instalacion Weeman:
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/8.png)
 
@@ -42,7 +42,7 @@ show
 ``````
 
 
-Iniciar servicio https puerto 8080:
+### Iniciar servicio https puerto 8080:
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/5.png)
 
@@ -58,7 +58,7 @@ ngrok http -bind-tls=true 8080
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/7.png)
 
 
-Configuracion de Weeman:
+### Configuracion de Weeman:
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/9.png)
 
@@ -69,6 +69,8 @@ set port 8080
 run
 ````````
 
+
+### Por ultimo, enviar la URL a la víctima y esperar a que abra ese enlace e inicie sesión con sus credenciales.
 
 
 
