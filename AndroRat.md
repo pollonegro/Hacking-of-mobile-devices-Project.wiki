@@ -1,4 +1,4 @@
-# AhMyth herramienta de acceso remoto (RAT) de código abierto.
+# AhMyth herramienta de acceso remoto (RAT)
 
 Características:
 
