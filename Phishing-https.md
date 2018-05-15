@@ -73,9 +73,13 @@ run
 ### Por ultimo, enviar la URL a la víctima y esperar a que abra ese enlace e inicie sesión con sus credenciales.
 
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/10.png)
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/11.png)
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/12.png)
 
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ngrok/13.png)
 
 
 
