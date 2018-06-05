@@ -41,15 +41,11 @@ cd AhMyth-Android-RAT
 cd AhMyth-Android-Server
 npm start
 
-
 ``````
 
 Binarios para la instalacion:
 
 [Binarios](https://github.com/AhMyth/AhMyth-Android-RAT/releases)
-
-
-
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/ah/ah1.png)
 
@@ -69,20 +65,15 @@ Binarios para la instalacion:
 ### Evil Droid 
 
 
-Download the tool from github
+Clonar git de github
 ``````console
 git clone https://github.com/M4sc3r4n0/Evil-Droid.git
 ``````
 
-Set script execution permission
+Dar permisos y ejecutar Evil-Droid Framework
 ``````console  
 cd Evil-Droid
 chmod +x evil-droid
-``````
-
-
-Run Evil-Droid Framework
-``````console
 ./evil-droid
 ``````	   
 
@@ -93,7 +84,7 @@ Run Evil-Droid Framework
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/spy/9.png)
 
 
-La apk se transfiere al terminal android, y al instalarse:
+La apk se transfiere al terminal android, y al ejecutarse:
 
 
 ![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/spy/10.png)
@@ -104,7 +95,7 @@ La apk se transfiere al terminal android, y al instalarse:
 ### METERPRETER ANDROID COMMANDS
 
 
-Core Commands
+Core
 ``````console
 ? - help menu
 background - moves the current session to the background
@@ -125,7 +116,7 @@ use - loads a meterpreter extension
 write - writes data to a channel
 ``````
 
-File System Commands
+Archivos
 ``````console
 cat - read and output to stdout the contents of a file
 cd - change directory on the victim
@@ -144,14 +135,14 @@ rmdir - remove directory on the victim system
 upload - upload a file from the attacker system to the victim
 ``````
 
-Networking Commands
+Red
 ``````console
 ipconfig - displays network interfaces with key information including IP address, etc.
 portfwd - forwards a port on the victim system to a remote service
 route - view or modify the victim routing table
 ``````
 
-System Commands
+Sistema
 ``````console
 clearav - clears the event logs on the victim's computer
 drop_token - drops a stolen token
@@ -170,7 +161,7 @@ steal_token - attempts to steal the token of a specified (PID) process
 sysinfo - gets the details about the victim computer such as OS and name
 ``````
 
-User Interface Commands
+Usuario
 ``````console
 enumdesktops - lists all accessible desktops
 getdesktop - get the current meterpreter desktop
@@ -182,14 +173,4 @@ screenshot - grabs a screenshot of the meterpreter desktop
 set_desktop - changes the meterpreter desktop
 uictl - enables control of some of the user interface components
 ``````
-
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/spy/11.png)
-
-
-
-
-
-
-
-
 
