@@ -96,7 +96,7 @@ Run Evil-Droid Framework
 La apk se transfiere al terminal android, y al instalarse:
 
 
-![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/spy/9.png)
+![](https://github.com/pollonegro/Hacking-of-mobile-devices-Project/blob/master/img/spy/10.png)
 
 
 
