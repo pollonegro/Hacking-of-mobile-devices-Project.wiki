@@ -11,12 +11,19 @@ MitmAP automatiza fácilmente el proceso de creación de un punto de acceso mali
 Características
 
 •	SSLstrip2 (para detección de HTTPS)
+
 •	Driftnet (para esnifar imágenes)
+
 •	Tshark
+
 •	Punto de acceso con todas las funciones, con límite de velocidad configurable
+
 •	mitmproxy
+
 •	Wireshark (para la captura de paquetes)
+
 •	DNS Spoofing
+
 •	Guardar resultados en el archivo
 
 
